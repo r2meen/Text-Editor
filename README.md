@@ -118,7 +118,7 @@ g++ -std=c++17 -Wall -Wextra -Iinclude main.cpp src/*.cpp -o text_editor
 | Name | GitHub | Responsibilities |
 |------|--------|------------------|
 | Shifa Soomro | [@shifafareed79](https://github.com/shifafareed79) | Document (Linked List) |
-| Muhammad Ibad Mirza | [@ibad-mirza](https://github.com/ibad-mirza) | Search & Replace (Dynamic Array) |
+| Muhammad Ibad Mirza | [@ibadd-mirza](https://github.com/ibadd-mirza) | Search & Replace (Dynamic Array) |
 | Rameen Zulfi | [@r2meen](https://github.com/r2meen) | Undo System & Stack |
 | Muhammad Saif Shoukat | [@Muhammad-Saif07](https://github.com/Muhammad-Saif07) | File Handling & Main Menu |
 
@@ -134,6 +134,6 @@ Distributed under the terms of the [LICENSE](LICENSE) file.
 
 <div align="center">
 
-**Made with ❤️ by Team Off Track**
+**Made with ✴ by Team Off Track**
 
 </div>
